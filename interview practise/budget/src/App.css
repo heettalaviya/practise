@@ -1,0 +1,58 @@
+.tracker-container {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  background: #f4f4f9;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+h2, h3 {
+  text-align: center;
+}
+
+.section, .summary, .history {
+  margin-top: 20px;
+}
+
+input {
+  padding: 8px;
+  margin: 5px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}
+
+button {
+  margin: 5px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  background: #4caf50;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+button.reset {
+  background: #f44336;
+  width: 100%;
+  margin-top: 15px;
+}
+
+.history ul {
+  list-style: none;
+  padding: 0;
+}
+
+.history li {
+  display: flex;
+  justify-content: space-between;
+  background: #fff;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 5px;
+  box-shadow: 0 0 5px #ddd;
+}
